@@ -906,7 +906,7 @@ void printofficetask(string officetasks[], string officetaskdate[], int officeta
 
     for (int i = 0; i < officetaskcounter; i++)
     {
-        if (officetaskUsernames[i] == signedInusers && officetasksstatus[i] == "completed")
+        if (officetaskUsernames[i] == signedInusers && officetasksstatus[i] == "Incompleted")
         {
             cout << left << setw(30) << officetasks[i] << setw(15) << officetaskdate[i] << setw(10) << officetaskpriorities[i] << endl;
             hasTasks = true;
@@ -920,36 +920,36 @@ void printofficetask(string officetasks[], string officetaskdate[], int officeta
 
     getch();
 }
-void printIncompleteTasks(string officetasks[], string officetaskdate[], int officetaskpriorities[], string officetasksstatus[], string officetaskUsernames[], string signedInusers, int &officetaskcounter)
-{
-    if (officetaskcounter == 0)
-    {
-        cout << "No tasks available!" << endl;
-        getch();
-        return;
-    }
+// void printIncompleteTasks(string officetasks[], string officetaskdate[], int officetaskpriorities[], string officetasksstatus[], string officetaskUsernames[], string signedInusers, int &officetaskcounter)
+// {
+//     if (officetaskcounter == 0)
+//     {
+//         cout << "No tasks available!" << endl;
+//         getch();
+//         return;
+//     }
 
-    bool hasTasks = false;
-    cout << "Incomplete Tasks:" << endl;
-    cout << left << setw(30) << "Task" << setw(15) << "Date" << setw(10) << "Priority" << endl;
-    cout << "-----------------------------------------------------------------" << endl;
+//     bool hasTasks = false;
+//     cout << "Incomplete Tasks:" << endl;
+//     cout << left << setw(30) << "Task" << setw(15) << "Date" << setw(10) << "Priority" << endl;
+//     cout << "-----------------------------------------------------------------" << endl;
 
-    for (int i = 0; i < officetaskcounter; i++)
-    {
-        if (officetaskUsernames[i] == signedInusers && officetasksstatus[i] == "incomplete")
-        {
-            cout << left << setw(30) << officetasks[i] << setw(15) << officetaskdate[i] << setw(10) << officetaskpriorities[i] << endl;
-            hasTasks = true;
-        }
-    }
+//     for (int i = 0; i < officetaskcounter; i++)
+//     {
+//         if (officetaskUsernames[i] == signedInusers && officetasksstatus[i] == "incomplete")
+//         {
+//             cout << left << setw(30) << officetasks[i] << setw(15) << officetaskdate[i] << setw(10) << officetaskpriorities[i] << endl;
+//             hasTasks = true;
+//         }
+//     }
 
-    if (!hasTasks)
-    {
-        cout << "No incomplete tasks found for the active user!" << endl;
-    }
+//     if (!hasTasks)
+//     {
+//         cout << "No incomplete tasks found for the active user!" << endl;
+//     }
 
-    getch();
-}
+//     getch();
+// }
 void printofficemeeting(string officemeetingUsernames[], string signedInusers, int &officemeetingcounter, string meetingtitle[], string venue[], string day[], string meetingdate[], string meetingtime[])
 {
     if (officemeetingcounter == 0)
